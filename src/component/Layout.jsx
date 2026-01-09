@@ -1,6 +1,8 @@
 import React from 'react';
 
 const Layout = () => {
+
+    // Let Suppose we have Backend Response
     const cards = [
         { id: 1, title: 'Revenue', value: '$54,234', change: '+12.5%' },
         { id: 2, title: 'Users', value: '8,549', change: '+5.2%' },
@@ -18,7 +20,7 @@ const Layout = () => {
             {/* Stats Cards */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
 
-                {/* Here We can Show the Card details */}
+                {/* Here We can Show the Card details using Backend Data */}
                 {cards.map((card) => (
                     <div key={card.id} className="bg-white p-6 rounded-xl shadow-sm border">
                         <div className="flex justify-between items-start">
@@ -49,7 +51,9 @@ const Layout = () => {
                                 </div>
                                 <div>
                                     <p className="font-medium">Project {item} updated</p>
-                                    <p className="text-gray-500 text-sm">2 hours ago</p>
+                                    <p className="text-gray-500 text-sm">
+                                        {new Date().toLocaleString()}
+                                    </p>
                                 </div>
                             </div>
                             <button className="text-blue-600 hover:text-blue-800">View</button>
