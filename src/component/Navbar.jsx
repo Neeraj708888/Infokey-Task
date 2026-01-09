@@ -5,7 +5,7 @@ const Navbar = () => {
         <nav className="flex items-center justify-between px-6 py-4 bg-blue-600 text-white shadow-md">
             {/* Left section */}
             <div className="flex items-center space-x-4">
-                <h1 className="text-xl font-bold">MyApp</h1>
+                <h1 className="text-xl font-bold">Infokey</h1>
                 <div className="hidden md:flex space-x-4">
                     <a href="#" className="hover:text-blue-200">Home</a>
                     <a href="#" className="hover:text-blue-200">Dashboard</a>
